@@ -1,5 +1,79 @@
 [
   {
+    "id": "ca3328c155671841f8fd8e82a949878ef7de5320c007151bfcd4265e5c87c3ae",
+    "type": "created",
+    "itemId": "8100001",
+    "title": "Introduzione della figura dello Psicologo del Lavoro e delle Organizzazioni nel sistema di tutela della salute e della sicurezza sul lavoro per tutti i datori di lavoro pubblici e privati",
+    "changes": [],
+    "createdAt": "2026-11-30T22:55:01.958Z",
+    "item": {
+      "id": "8100001",
+      "title": "Introduzione della figura dello Psicologo del Lavoro e delle Organizzazioni nel sistema di tutela della salute e della sicurezza sul lavoro per tutti i datori di lavoro pubblici e privati",
+      "category": "OCCUPAZIONE E LAVORO",
+      "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
+      "status": "IN RACCOLTA FIRME",
+      "committee": "",
+      "signaturesCount": 139,
+      "quorum": 50000,
+      "openingDate": "2026-11-30",
+      "deadline": "2027-05-30",
+      "detailUrl": "https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/8100001",
+      "logoUrl": "https://firmereferendum.giustizia.it/referendum/api-portal/iniziativa/public/logo/8100001",
+      "raw": {
+        "dataApertura": "2026-11-30",
+        "dataFineRaccolta": "2027-05-30",
+        "dataFineValidita": "9999-12-31",
+        "dataGazzetta": "2026-11-28",
+        "dataInizioRaccolta": "2026-11-30",
+        "dataInizioValidita": "2026-11-30",
+        "dataIns": "2026-11-30T12:26:38",
+        "dataUltimoAgg": "2026-11-30",
+        "descrizione": "L'iniziativa nasce dalla necessità di riconoscere pienamente la dimensione psicologica della salute e di rafforzare la prevenzione dei rischi psicologici e psicosociali connessi all'organizzazione e all'ambiente di lavoro, tra cui stress lavoro-correlato, burnout, violenze, molestie, discriminazioni e conflittualità organizzative.\n\nLa proposta definisce le funzioni, le competenze e le responsabilità dello Psicologo del Lavoro e delle Organizzazioni, prevedendone l'integrazione nel sistema di prevenzione disciplinato dal D. Lgs. 81/2008, in collaborazione con le altre figure della salute e sicurezza sul lavoro.\n\nL'obiettivo è intervenire sui fattori organizzativi che possono determinare o alimentare il disagio lavorativo, promuovendo ambienti di lavoro più sicuri e sani, e rispettosi della dignità delle persone.",
+        "descrizioneBreve": "La proposta introduce la figura dello Psicologo del Lavoro e delle Organizzazioni nel sistema di tutela della salute e della sicurezza sul lavoro, con l'obiettivo di rafforzare la prevenzione e la gestione dei rischi psicologici e psicosociali nei contesti lavorativi, promuovendo la salute psicologica, la dignità e il benessere delle lavoratrici e dei lavoratori.",
+        "estremi": "6100001",
+        "id": 8100001,
+        "idComitato": [],
+        "idDecCatIniziativa": {
+          "dataFineValidita": "1999-12-31",
+          "dataInizioValidita": "2021-08-01",
+          "descrizione": "OCCUPAZIONE E LAVORO",
+          "id": 12,
+          "nome": "OCCUPAZIONE E LAVORO"
+        },
+        "idDecStatoIniziativa": {
+          "dataFineValidita": "9999-12-31",
+          "dataInizioValidita": "2021-08-01",
+          "descrizione": "IN RACCOLTA FIRME",
+          "id": 2,
+          "nome": "IN RACCOLTA FIRME"
+        },
+        "idDecStatoLogo": {
+          "dataFineValidita": "9999-12-31",
+          "dataInizioValidita": "2021-09-22",
+          "descrizione": "VERIFICATO",
+          "id": 1,
+          "nome": "VERIFICATO"
+        },
+        "idDecTipoIniziativa": {
+          "dataFineValidita": "9999-12-31",
+          "dataInizioValidita": "2021-08-01",
+          "descrizione": "Legge di iniziativa popolare (art. 71 Costituzione)",
+          "id": 4,
+          "nome": "Legge di iniziativa popolare (art. 71 Costituzione)"
+        },
+        "logo": "",
+        "quesito": "",
+        "quorum": 50000,
+        "sito": "https://sdplsindacato.it/proposta-di-legge/ ",
+        "sostenitori": 139,
+        "supportata": false,
+        "titolo": "Introduzione della figura dello Psicologo del Lavoro e delle Organizzazioni nel sistema di tutela della salute e della sicurezza sul lavoro per tutti i datori di lavoro pubblici e privati\n",
+        "titoloLeggeCostituzionale": "Introduzione della figura dello Psicologo del Lavoro e delle Organizzazioni nel sistema di tutela della salute e della sicurezza sul lavoro per tutti i datori di lavoro pubblici e privati"
+      },
+      "hash": "edc6e1d83d923a120f828c044260e4491f64388825763bf1e01c24bd3a7a490a"
+    }
+  },
+  {
     "id": "bc47f890c8a7d6ef2cd690bf48a18894af1aeadc141ded788daf844fac02761d",
     "type": "created",
     "itemId": "8000005",
