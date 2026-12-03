@@ -263,7 +263,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 8153,
+    "signaturesCount": 8154,
     "quorum": 50000,
     "openingDate": "2024-10-30",
     "deadline": "9999-12-31",
@@ -315,12 +315,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "https://www.lucianolorini.it/laureaallamemoria/",
-      "sostenitori": 8153,
+      "sostenitori": 8154,
       "supportata": false,
       "titolo": "«Legge Lorini-Papa: Concessione della Laurea alla Memoria come Atto di Umanità e Riconoscimento»",
       "titoloLeggeCostituzionale": "«Legge Lorini-Papa: Concessione della Laurea alla Memoria come Atto di Umanità e Riconoscimento»"
     },
-    "hash": "79993df60aa99076fe7d558bae0bcf3f04740f6d9a86e53dfb4e429e35ea462d"
+    "hash": "ca5e31e5d76669801c5e79fdcd0891e19c981c6df339b438423912bfd7e0bc5c"
   },
   {
     "id": "1800000",
@@ -653,7 +653,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 8617,
+    "signaturesCount": 8618,
     "quorum": 50000,
     "openingDate": "2025-02-08",
     "deadline": "9999-12-31",
@@ -697,12 +697,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "www.comitatogenitoriperifigli.it ",
-      "sostenitori": 8617,
+      "sostenitori": 8618,
       "supportata": false,
       "titolo": "Norme in materia di tutela del diritto dei minori alla bigenitorialità",
       "titoloLeggeCostituzionale": "Norme in materia di tutela del diritto dei minori alla bigenitorialità"
     },
-    "hash": "a89d5735d61b61a0c79d89e1f8f9f8f70f1a7fe22f15d2a50df6e0663d6f1ce1"
+    "hash": "bccfa4568e67f87384467122a7185e679cd2ea0d5327d8ae6c6cc8370d47e7c7"
   },
   {
     "id": "2400001",
@@ -711,7 +711,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 10306,
+    "signaturesCount": 10307,
     "quorum": 50000,
     "openingDate": "2025-02-14",
     "deadline": "9999-12-31",
@@ -754,12 +754,12 @@
       },
       "quesito": "",
       "quorum": 50000,
-      "sostenitori": 10306,
+      "sostenitori": 10307,
       "supportata": false,
       "titolo": "Legge “Guglielmo Minervini” - Quote Generazionali in Parlamento, nelle Regioni e nei Comuni",
       "titoloLeggeCostituzionale": "Legge “Guglielmo Minervini” - Quote Generazionali in Parlamento, nelle Regioni e nei Comuni"
     },
-    "hash": "f7d13a5e571965eb541a2ec2f777059283b37d5e781ab82785b87dcc52832181"
+    "hash": "ac25a36ed4af765f8c839d25dfde93132fc706916562ac4498ba7b308305c9e4"
   },
   {
     "id": "2500001",
@@ -835,7 +835,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 4186,
+    "signaturesCount": 4187,
     "quorum": 50000,
     "openingDate": "2025-03-01",
     "deadline": "9999-12-31",
@@ -887,12 +887,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "www.dubitoergocogito.it",
-      "sostenitori": 4186,
+      "sostenitori": 4187,
       "supportata": false,
       "titolo": "“Disposizioni per il riconoscimento della specificità militare”",
       "titoloLeggeCostituzionale": "“Disposizioni per il riconoscimento della specificità militare”"
     },
-    "hash": "65dde0e411cc3ff2fed4cc22d3c9297afa539babd1188de9f8df2ae02f0fbb9e"
+    "hash": "bd2adb414e1cc959c2b4d45fe6249e4ac2c3250c121bb8c93658a55eeb7aea9c"
   },
   {
     "id": "2700001",
@@ -1035,7 +1035,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 2781,
+    "signaturesCount": 2783,
     "quorum": 50000,
     "openingDate": "2025-05-13",
     "deadline": "9999-12-31",
@@ -1087,12 +1087,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "https://italexitperlitalia.it/iniziative",
-      "sostenitori": 2781,
+      "sostenitori": 2783,
       "supportata": false,
       "titolo": "Legge di Iniziativa Popolare Costituzionale: Disposizioni sulla indizione di un referendum di indirizzo per la richiesta ai cittadini italiani di manifestare la volontà di uscire dall’Unione Europea.",
       "titoloLeggeCostituzionale": "Legge di Iniziativa Popolare Costituzionale: Disposizioni sulla indizione di un referendum di indirizzo per la richiesta ai cittadini italiani di manifestare la volontà di uscire dall’Unione Europea."
     },
-    "hash": "e6ea0bf46136b3cbc1bbd66ff466c191928b4079b828caea4ec6504668d9afdb"
+    "hash": "00e8d48e685daaef6c6e897d6a4537ca5e7e1e46e61d7673c7bc2c56b244421d"
   },
   {
     "id": "3400003",
@@ -1167,7 +1167,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 16414,
+    "signaturesCount": 16418,
     "quorum": 50000,
     "openingDate": "2025-05-28",
     "deadline": "9999-12-31",
@@ -1219,12 +1219,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "www.radicisane.it",
-      "sostenitori": 16414,
+      "sostenitori": 16418,
       "supportata": false,
       "titolo": "“Introduzione dell’insegnamento dell’Educazione alimentare, ambientale e agli stili di vita sani nelle scuole, enti di istruzione e formazione di Forze Armate, Forze di Polizia e di pubblico soccorso\"",
       "titoloLeggeCostituzionale": "“Introduzione dell’insegnamento dell’Educazione alimentare, ambientale e agli stili di vita sani nelle scuole, enti di istruzione e formazione di Forze Armate, Forze di Polizia e di pubblico soccorso”"
     },
-    "hash": "d13a880df798225ab61bc5bb0a47c0c9e726d880723208596fcbd96dacda34a2"
+    "hash": "674f8a83d2d0a3041e4821ec54fcb593d062a65febb87d854c3d5f7db66fe5a9"
   },
   {
     "id": "3800002",
@@ -1424,7 +1424,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 5939,
+    "signaturesCount": 5947,
     "quorum": 50000,
     "openingDate": "2025-06-09",
     "deadline": "9999-12-31",
@@ -1476,12 +1476,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "www.rispettopertuttiglianimali.it",
-      "sostenitori": 5939,
+      "sostenitori": 5947,
       "supportata": false,
       "titolo": "SALVIAMO GLI ORSI DISTRIBUENDOLI IN TUTTE LE REGIONI ALPINE ITALIANE",
       "titoloLeggeCostituzionale": "RIDISTRIBUIAMO GLI ORSI SULL'ARCO ALPINO"
     },
-    "hash": "faee192039e2ecd533c73c643bd27a4ba82d923edaa575f0aa2edeb7a230add9"
+    "hash": "442226e4181c2b639ef215a099679efd715e149b9f5dd8a680f80ed45e749bc2"
   },
   {
     "id": "3900020",
@@ -2016,7 +2016,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 4528,
+    "signaturesCount": 4535,
     "quorum": 50000,
     "openingDate": "2025-08-31",
     "deadline": "9999-12-31",
@@ -2068,12 +2068,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "https://www.facebook.com/figlidellestelleodv",
-      "sostenitori": 4528,
+      "sostenitori": 4535,
       "supportata": false,
       "titolo": "SPAZZAPOLTRONE",
       "titoloLeggeCostituzionale": "SPAZZAPOLTRONE"
     },
-    "hash": "f5468fcab8bd89a1eb5e0395b28239c3d889688a41830e8084c5c7084e34e143"
+    "hash": "95e970dc87aba3b0b2aef4f1a8d2c41c26089544bd0e043b259dfa6d7fb98f05"
   },
   {
     "id": "4600002",
@@ -2082,7 +2082,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 1829,
+    "signaturesCount": 1830,
     "quorum": 50000,
     "openingDate": "2025-08-31",
     "deadline": "9999-12-31",
@@ -2134,12 +2134,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "https://www.facebook.com/figlidellestelleodv",
-      "sostenitori": 1829,
+      "sostenitori": 1830,
       "supportata": false,
       "titolo": "STUDIO SENZA BARRIERE",
       "titoloLeggeCostituzionale": "Disposizioni per l’abolizione dell’obbligo di frequenza nella didattica frontale dei corsi universitari"
     },
-    "hash": "0a597b7557f650b976d97848960c17e16d9e18606220d7d2304513f6dec6d382"
+    "hash": "3208096ccd50409dd8d09c9d1ebf794f6c3b4751b6c2a4de068a1f9a071754fd"
   },
   {
     "id": "4900001",
@@ -2349,7 +2349,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 18255,
+    "signaturesCount": 18256,
     "quorum": 50000,
     "openingDate": "2024-07-26",
     "deadline": "9999-12-31",
@@ -2401,12 +2401,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "https://www.acli.it/la-tua-politica/",
-      "sostenitori": 18255,
+      "sostenitori": 18256,
       "supportata": false,
       "titolo": "La Tua Politica. Scelte per la Democrazia - Proposta di legge sulla Democrazia interna e la Trasparenza dei Partiti Politici",
       "titoloLeggeCostituzionale": "Norme per la democrazia, la trasparenza di bilancio ed il finanziamento pubblico dei partiti politici (art. 49 della Costituzione)pubblico diretto alla partecipazione politica"
     },
-    "hash": "81cec985c50e50b8e636571c26c3c8ff60a6d2425e855d83d7478630dc4786a1"
+    "hash": "c50293d220dd7e5339c19b486cb22193c91970dc69efa46b635a1f5e8f931af0"
   },
   {
     "id": "500023",
@@ -2481,7 +2481,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 5962,
+    "signaturesCount": 5976,
     "quorum": 50000,
     "openingDate": "2025-11-15",
     "deadline": "2026-05-15",
@@ -2533,12 +2533,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "https://votolibeguale.it",
-      "sostenitori": 5962,
+      "sostenitori": 5976,
       "supportata": false,
       "titolo": "ABROGAZIONE DEL VOTO CONGIUNTO TRA CANDIDATI  UNINOMINALI E LISTE PLURINOMINALI LEGGE ELETTORALE PER CAMERA E SENATO",
       "titoloLeggeCostituzionale": "Abrogazione del voto congiunto  tra  candidati  uninominali e liste plurinominali legge elettorale per Camera e Senato"
     },
-    "hash": "379bd07c7015d92b51281f679a884ff9d3802ac9b9769c5c9c67a30e2fb795dc"
+    "hash": "b3f045065624416b2c162ba2e8f240c40ae274510523a3defb61aa7af3d37746"
   },
   {
     "id": "5200001",
@@ -2547,7 +2547,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 6336,
+    "signaturesCount": 6350,
     "quorum": 50000,
     "openingDate": "2025-11-15",
     "deadline": "2026-05-15",
@@ -2599,12 +2599,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "https://votolibeguale.it",
-      "sostenitori": 6336,
+      "sostenitori": 6350,
       "supportata": false,
       "titolo": "ABOLIZIONE PLURICANDIDATURE LEGGE ELETTORALE PER CAMERA E SENATO: OGNI CANDIDATO IN UN SOLO COLLEGIO UNINOMINALE O PLURINOMINALE. ABOLIZIONE SOGLIE DI SBARRAMENTO",
       "titoloLeggeCostituzionale": "Abolizione pluricandidature  legge  elettorale  per  Camera  e Senato:  ogni  candidato  in   un   solo   collegio   uninominale   o plurinominale"
     },
-    "hash": "59f8f3821bda3b272fe7418d6511f12b2e17d1e657913525f1963bee1b8cfc2c"
+    "hash": "a703ba7e8101bb9326a07f242de7de6a9f89c69d4518d866db32fb7bc0f946b2"
   },
   {
     "id": "5200003",
@@ -2613,7 +2613,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 3624,
+    "signaturesCount": 3631,
     "quorum": 50000,
     "openingDate": "2025-11-15",
     "deadline": "2026-05-15",
@@ -2665,12 +2665,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "https://votolibeguale.it",
-      "sostenitori": 3624,
+      "sostenitori": 3631,
       "supportata": false,
       "titolo": "Voto di Preferenza Firme Presentazione e Selezione Candidati\n",
       "titoloLeggeCostituzionale": "Reintroduzione voto preferenza in listini plurinominali legge elettorale Camera e Senato. \"Modifiche al t.u. dpr 30/3/1957, n.361, e al t.u. d.lgs. 20/12/1993, n. 533 elezione Camera  e Senato\""
     },
-    "hash": "0038faf62c5e96b57ca02ec39d15c79cefb7e8a91703755c9aeb17c37283a3c7"
+    "hash": "c8b057fd84190bbe813e5e3e67abd6565d7a3815b0e73965e9a240516759335e"
   },
   {
     "id": "5400028",
@@ -2679,7 +2679,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 2948,
+    "signaturesCount": 2953,
     "quorum": 50000,
     "openingDate": "2025-12-19",
     "deadline": "2026-06-19",
@@ -2731,12 +2731,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "comitatogiustiziaequitafamiliare.it",
-      "sostenitori": 2948,
+      "sostenitori": 2953,
       "supportata": false,
       "titolo": "MODIFICA AL CODICE CIVILE E AL CODICE DI PROCEDURA CIVILE PER LA RIFORMA DEL DIRITTO DI FAMIGLIA \n",
       "titoloLeggeCostituzionale": "MODIFICA AL CODICE CIVILE E AL CODICE DI PROCEDURA CIVILE PER LA RIFORMA DEL DIRITTO DI FAMIGLIA"
     },
-    "hash": "9ab40321da2cc26b90b3717bfb159235ad85a3bc3ac0b1d69441d706485726e4"
+    "hash": "0d3de65a778a441213e79d471133449a31e51c2da82bc185fc43d437ab1d25bd"
   },
   {
     "id": "5400032",
@@ -2745,7 +2745,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 2911,
+    "signaturesCount": 2918,
     "quorum": 50000,
     "openingDate": "2025-12-20",
     "deadline": "2026-06-20",
@@ -2797,12 +2797,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "comitatogiustiziaequitafamiliare.it",
-      "sostenitori": 2911,
+      "sostenitori": 2918,
       "supportata": false,
       "titolo": "MODIFICHE AI CODICI PENALE, CIVILE, DI PROCEDURA PENALE E DI PROCEDURA CIVILE FINALIZZATE A GARANTIRE L’UGUAGLIANZA DEI CITTADINI DAVANTI ALLA LEGGE E AL GIUSTO PROCESSO, MISURE DETERRENTI ALL’USO STRUMENTALE DEL SISTEMA GIUDIZIARIO E OTTIMIZZAZIONE DELLE RISORSE PUBBLICHE PER LA TUTELA DELLE VITTIME DI VIOLENZA E DEI MINORI",
       "titoloLeggeCostituzionale": "MODIFICHE AI CODICI PENALE, CIVILE, DI PROCEDURA PENALE E DI PROCEDURA CIVILE FINALIZZATE A GARANTIRE L’UGUAGLIANZA DEI CITTADINI DAVANTI ALLA LEGGE E AL GIUSTO PROCESSO, MISURE DETERRENTI "
     },
-    "hash": "b40849741123b428ca4aa0678fd82a58f139dfa35b4c4a892ac12c7a96b6d822"
+    "hash": "bf1b3dd46a3f6dc534ce61f136cbdf8c003ada1c1fd95112dee46d941a1929d9"
   },
   {
     "id": "5500012",
@@ -2811,7 +2811,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 16922,
+    "signaturesCount": 16951,
     "quorum": 50000,
     "openingDate": "2026-01-13",
     "deadline": "2026-07-13",
@@ -2863,12 +2863,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "https://www.facebook.com/groups/redditominimogarantitoindividuale/?ref=share",
-      "sostenitori": 16922,
+      "sostenitori": 16951,
       "supportata": false,
       "titolo": "REDDITO MINIMO GARANTITO INDIVIDUALE (RMGI)",
       "titoloLeggeCostituzionale": "REDDITO MINIMO GARANTITO INDIVIDUALE (RMGI)"
     },
-    "hash": "9a1b3530e1a66be42e5e27c9151ce478c409705f04e6b636cbbe23287147e06c"
+    "hash": "0675d5b7d62264ddca23843064bf2f3bd7b11088e4f6a41a8a39c73a916dee14"
   },
   {
     "id": "5600002",
@@ -3010,7 +3010,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 910,
+    "signaturesCount": 912,
     "quorum": 50000,
     "openingDate": "2026-01-25",
     "deadline": "2026-07-25",
@@ -3062,12 +3062,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "https://partitopopolarenord.org/proposte-di-legge/scuola-identita-e-storia-regionale/",
-      "sostenitori": 910,
+      "sostenitori": 912,
       "supportata": false,
       "titolo": "STORIA REGIONALE IN COSTITUZIONE: IDENTITA' E SENTIMENTO DI APPARTENENZA - Modifiche dell’art. 9 della Costituzione in materia della tutela della conoscenza storica regionale attraverso il sistema scolastico\n",
       "titoloLeggeCostituzionale": "Modifiche dell’art. 9 della Costituzione in materia della tutela della conoscenza storica regionale attraverso il sistema scolastico"
     },
-    "hash": "7211034cc20a1c8cb74fbb8af3022ec5439a49e9fb9c161b7aaa8e3bf241fd9f"
+    "hash": "af35efcaea4157a332d4034c03333c8f8500defe0956952a07f906ba5aa5c5e0"
   },
   {
     "id": "5600006",
@@ -3411,7 +3411,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 7732,
+    "signaturesCount": 7744,
     "quorum": 50000,
     "openingDate": "2026-02-16",
     "deadline": "2026-08-16",
@@ -3462,12 +3462,12 @@
       "logo": "",
       "quesito": "",
       "quorum": 50000,
-      "sostenitori": 7732,
+      "sostenitori": 7744,
       "supportata": false,
       "titolo": "Disposizioni per la prevenzione e il contrasto degli atti di bullismo",
       "titoloLeggeCostituzionale": "Disposizioni per la prevenzione e il contrasto degli atti di bullismo"
     },
-    "hash": "1e308b4e20e1e2650a0550f8beefcb6ec5161bd59f0111374c7fb06a630831d5"
+    "hash": "6177964f222f1d279c9fc7d7ad06842b62944dedf3e4efe6b91881bb1fd8f1ba"
   },
   {
     "id": "6000002",
@@ -3476,7 +3476,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 7064,
+    "signaturesCount": 7079,
     "quorum": 50000,
     "openingDate": "2026-03-03",
     "deadline": "2026-09-03",
@@ -3528,12 +3528,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "Proposta legislativa scritta dall'avv.Valentina Presicce ",
-      "sostenitori": 7064,
+      "sostenitori": 7079,
       "supportata": false,
       "titolo": "\"NOEMI DURINI\"",
       "titoloLeggeCostituzionale": "\"Noemi Durini\""
     },
-    "hash": "43a8a70de15ef881a34f5567c416ca74eac6e4ac9a9488822b8bf3a7b40d6e00"
+    "hash": "ea3b06000c9af942437f4f209e3bcce0dc9be99cf85501095d2eb95feab488f0"
   },
   {
     "id": "600003",
@@ -3810,7 +3810,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 3617,
+    "signaturesCount": 3627,
     "quorum": 50000,
     "openingDate": "2026-05-03",
     "deadline": "2026-11-03",
@@ -3862,12 +3862,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "www.alberodellefamiglie.it",
-      "sostenitori": 3617,
+      "sostenitori": 3627,
       "supportata": false,
       "titolo": "INTERVENTI PER GARANTIRE L’ EQUITA’ E IL DIRITTO DI ACCESSO ALLE CURE  PER TUTTI I BAMBINI E GLI ADOLESCENTI NEL TERRITORIO ITALIANO.  MISURE PER IL SOSTEGNO DELL’ATTIVITA’ NEONATOLOGICA E PEDIATRICA",
       "titoloLeggeCostituzionale": "INTERVENTI PER GARANTIRE L’ EQUITA’ E IL DIRITTO DI ACCESSO ALLE CURE PER TUTTI I BAMBINI E GLI ADOLESCENTI NEL TERRITORIO ITALIANO. MISURE PER IL SOSTEGNO DELL’ATTIVITA’ NEONATOLOGICA E PEDIATRICA"
     },
-    "hash": "db4bb0164de99ceb490cc51c8bcbc2ef93edacaf677dfe8bdc8fa72d63af87f8"
+    "hash": "46d131593a65092b209073d424590156f72aca9df1151508a0da1e69eab1cc18"
   },
   {
     "id": "6500000",
@@ -3943,7 +3943,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 27769,
+    "signaturesCount": 27795,
     "quorum": 50000,
     "openingDate": "2026-05-10",
     "deadline": "2026-11-10",
@@ -3995,12 +3995,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "https://comitatoitalianeutrale.it/",
-      "sostenitori": 27769,
+      "sostenitori": 27795,
       "supportata": false,
       "titolo": "NEUTRALITÀ dell'ITALIA, per la pace e contro la guerra. Garanzie di costituzionalità nell'adesione alle Organizzazioni Internazionali implicanti limitazioni di sovranità.",
       "titoloLeggeCostituzionale": "Modifiche all'articolo 11 della Costituzione recanti: \"neutralità permanente dell'Italia e garanzie di costituzionalità in materia di organizzazione internazionale\""
     },
-    "hash": "838a99ff6ba396063f2582ad440d10b4c17bf740dce332d596ade7a292c81324"
+    "hash": "8474598d327572f680360dfcf0473dd55ca883a2a767de93f573ba852bf603ff"
   },
   {
     "id": "6500012",
@@ -4210,7 +4210,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 416,
+    "signaturesCount": 418,
     "quorum": 50000,
     "openingDate": "2026-05-25",
     "deadline": "2026-11-25",
@@ -4253,12 +4253,12 @@
       },
       "quesito": "",
       "quorum": 50000,
-      "sostenitori": 416,
+      "sostenitori": 418,
       "supportata": false,
       "titolo": "DISPOSIZIONI IN MATERIA DI INTEGRAZIONE DELL'ARTE NELLE OPERE DI EDILIZIA PUBBLICA\nModifiche alla legge 29 luglio 1949 n. 717 e nuova disciplina organica\n",
       "titoloLeggeCostituzionale": "DISPOSIZIONI IN MATERIA DI INTEGRAZIONE DELL'ARTE NELLE OPERE DI EDILIZIA PUBBLICA Modifiche alla legge 29 luglio 1949 n. 717 e nuova disciplina organica"
     },
-    "hash": "09edad7aa69005a61a8a1991701fbd1eb3a1de70efd07653482e539c21bc5cac"
+    "hash": "82f5332c8ecd32f85017cbccd51fe3434f3e3e982c5c462493341b7d392c6f21"
   },
   {
     "id": "6700009",
@@ -4392,7 +4392,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 58843,
+    "signaturesCount": 58873,
     "quorum": 50000,
     "openingDate": "2026-06-12",
     "deadline": "2026-12-12",
@@ -4444,12 +4444,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "www.pariallapari.it",
-      "sostenitori": 58843,
+      "sostenitori": 58873,
       "supportata": false,
       "titolo": "Disposizioni per l’introduzione del congedo paritario obbligatorio tra madre e padre: Per il superamento delle disuguaglianze di genere, la redistribuzione del lavoro di cura, il sostegno alla natalità e la tutela effettiva della famiglia e dell’infanzia.",
       "titoloLeggeCostituzionale": "Disposizioni per l’introduzione del congedo paritario obbligatorio tra madre e padre"
     },
-    "hash": "bbd5ed5302d3e51ccc137347304a9ca2c98faa12ffa2cc0838945a3d3ee3c6d4"
+    "hash": "c474514c246ae531b70e756fa063aadbff153ce858c4fc4fd254877390dc6b59"
   },
   {
     "id": "700000",
@@ -4458,7 +4458,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 23644,
+    "signaturesCount": 23647,
     "quorum": 50000,
     "openingDate": "2024-08-04",
     "deadline": "9999-12-31",
@@ -4501,12 +4501,12 @@
       },
       "quesito": "",
       "quorum": 50000,
-      "sostenitori": 23644,
+      "sostenitori": 23647,
       "supportata": false,
       "titolo": "Abolizione dei ticket sanitari ",
       "titoloLeggeCostituzionale": "Abolizione dei ticket sanitari"
     },
-    "hash": "505cd49a1417ae8186238b67e7b90b49b37a5b1b29c265d099d296b6779115e0"
+    "hash": "169614a36aa8be98d424de14de745a914f665ad9d18ed4076ed6891e2ea160b3"
   },
   {
     "id": "7100000",
@@ -4515,7 +4515,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 58726,
+    "signaturesCount": 58776,
     "quorum": 50000,
     "openingDate": "2026-07-06",
     "deadline": "2027-01-06",
@@ -4567,12 +4567,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "https://animalequality.it/campagna/stop-macellazione-cavalli/fine-corsa/",
-      "sostenitori": 58726,
+      "sostenitori": 58776,
       "supportata": false,
       "titolo": "Divieto di macellazione degli equidi e altre disposizioni\nper la loro tutela",
       "titoloLeggeCostituzionale": "Divieto di macellazione degli equidi e altre disposizioni per la loro tutela"
     },
-    "hash": "33c2f411d2ece7e6c87da4394100c3144a598d95a64e1e3bc6f19177b0670bc1"
+    "hash": "73673fa09e32daad5130a0d9e437d15b3c67154ec2c19daa073e5f60400e2150"
   },
   {
     "id": "7200004",
@@ -4581,7 +4581,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 152,
+    "signaturesCount": 153,
     "quorum": 50000,
     "openingDate": "2026-07-11",
     "deadline": "2027-01-11",
@@ -4624,12 +4624,12 @@
       },
       "quesito": "",
       "quorum": 50000,
-      "sostenitori": 152,
+      "sostenitori": 153,
       "supportata": false,
       "titolo": "Formale rinuncia unilaterale al credito deteriorato cancellato dal bilancio con liberazione del debitore.",
       "titoloLeggeCostituzionale": "Formale rinuncia unilaterale al credito deteriorato cancellato dal bilancio con liberazione del debitore."
     },
-    "hash": "15be99639a93572c7d416b093793794a0f9e5aabe6557eacb07cdbf165b0bdb5"
+    "hash": "cb3f9db39c9d8d699e4947bcbd2f86a392b3371ffa98e6c0032a68fad734e2c1"
   },
   {
     "id": "7200005",
@@ -4829,7 +4829,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 531,
+    "signaturesCount": 546,
     "quorum": 50000,
     "openingDate": "2026-07-17",
     "deadline": "2027-01-17",
@@ -4881,12 +4881,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "https://www.comitatobigenitorialitaepariopportunita.it/",
-      "sostenitori": 531,
+      "sostenitori": 546,
       "supportata": false,
       "titolo": "Norme cotro le false accuse strumentali - Inserimento Art. 368-bis C.P. ed art 337-decies C.C.",
       "titoloLeggeCostituzionale": "Norme cotro le false accuse strumentali - Inserimento Art. 368-bis C.P. ed art 337-decies C.C.7-decies C.C."
     },
-    "hash": "e1c161a56c80ff226e48cc5da659ff4f6d85d603dfbba63a3e75031e37cb0f94"
+    "hash": "9076c533c2b97378c78006391798d8a511f7b6c1188ce0a33cf2e7f816e9942a"
   },
   {
     "id": "7300006",
@@ -4895,7 +4895,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 490,
+    "signaturesCount": 494,
     "quorum": 50000,
     "openingDate": "2026-07-18",
     "deadline": "2027-01-18",
@@ -4947,12 +4947,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "https://www.comitatobigenitorialitaepariopportunita.it/",
-      "sostenitori": 490,
+      "sostenitori": 494,
       "supportata": false,
       "titolo": "Norme per la tutela universale delle vittime di violenza e per il riconoscimento degli uomini vittime di violenza",
       "titoloLeggeCostituzionale": "Norme per la tutela universale delle vittime di violenza e per il riconoscimento degli uomini vittime di violenza"
     },
-    "hash": "cc05af9b6e7f7dbfb1ad44f201467e04bb6b0f1faa4e717eed87ab2bc70e58c7"
+    "hash": "b9fbd5b538dff41476965a8755ad7277a7bdaeebfd3347c6542fa2e5e5721d06"
   },
   {
     "id": "7300010",
@@ -4961,7 +4961,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 307,
+    "signaturesCount": 310,
     "quorum": 50000,
     "openingDate": "2026-07-19",
     "deadline": "2027-01-19",
@@ -5013,12 +5013,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "https://www.comitatobigenitorialitaepariopportunita.it/",
-      "sostenitori": 307,
+      "sostenitori": 310,
       "supportata": false,
       "titolo": "ABROGAZIONE della LEGGE 2 dicembre 2025 , n. 181 (Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti delle donne e per la tutela delle vittime. )",
       "titoloLeggeCostituzionale": "ABROGAZIONE della LEGGE 2 dicembre 2025 , n. 181 (Introduzione del delitto di femminicidio e altri interventi normativi per il contrasto alla violenza nei confronti delle donne "
     },
-    "hash": "8f3cf75f555b0c8deabe7619e9cd0263f2ee5758c77d20368207dff5a3153cfe"
+    "hash": "46c44c202ee6019e6c59ababd1f9c40df93e50925d2d5140d92fa8ed58fdb5f6"
   },
   {
     "id": "7300012",
@@ -5094,7 +5094,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 8181,
+    "signaturesCount": 8191,
     "quorum": 50000,
     "openingDate": "2026-07-19",
     "deadline": "2027-01-19",
@@ -5146,12 +5146,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "https://contanteliberta.it",
-      "sostenitori": 8181,
+      "sostenitori": 8191,
       "supportata": false,
       "titolo": "IL CONTANTE È LIBERTÀ. SUBITO IN COSTITUZIONE. Ogni limitazione di sovranità deve rispettare la Costituzione. L’euro digitale è innovazione ma dà potere di controllo. Il contante è libertà, non si spegne con un clic.  Servono limiti e garanzie. La sovranità monetaria deve restare agli Italiani. Obiettivo: una moneta al servizio dei cittadini e delle imprese italiane. ",
       "titoloLeggeCostituzionale": "Modifiche all'articolo 47 della Costituzione in materia di garanzia dell'uso del denaro contante avente corso legale"
     },
-    "hash": "972d6966e2556e1f3cd1bafad836f974124f0c1e3feeee7ac14b027d88649244"
+    "hash": "b36987d05d1073b03f38fd2cf8b75ef3387829875dff59c0efcd24c1763cea85"
   },
   {
     "id": "7300027",
@@ -5160,7 +5160,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 444,
+    "signaturesCount": 449,
     "quorum": 50000,
     "openingDate": "2026-07-20",
     "deadline": "2027-01-20",
@@ -5204,12 +5204,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "www.comitatobigenitorialitaepariopportunita.it ",
-      "sostenitori": 444,
+      "sostenitori": 449,
       "supportata": false,
       "titolo": "Norme in materia di tutela della bigenitorialità e diritto di famiglia",
       "titoloLeggeCostituzionale": "Norme in materia di tutela della bigenitorialità e diritto di famiglia"
     },
-    "hash": "52888bdb04844ef3adf7ff5b75321e520d20b0487b6a938680cb7fa0d6ebe505"
+    "hash": "5e6ef3aa05ff9b4249f8181ae3b67a27e8bfe9ed5999fa59752b29179bad9de8"
   },
   {
     "id": "7300029",
@@ -5218,7 +5218,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 43869,
+    "signaturesCount": 44988,
     "quorum": 50000,
     "openingDate": "2026-07-23",
     "deadline": "2027-01-23",
@@ -5270,12 +5270,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "www.leggianimaliste.it",
-      "sostenitori": 43869,
+      "sostenitori": 44988,
       "supportata": false,
       "titolo": "“Carcere vero per chi commette reati sugli animali”: Innalzamento delle pene e introduzione di gravi recidive e aggravanti per chi uccide, maltratta e abbandona animali.",
       "titoloLeggeCostituzionale": "Modifiche  degli  articoli   544-bis,   544-ter,   544-quater, 544-quinquies e 727 del codice penale  con  innalzamento  delle  pene edittali per chi  maltratta,  uccide  o  abbandona  animali."
     },
-    "hash": "4de12ccfd6c75d4cf29c8048b513e78e01c2bc34989fa1b8b147082633959d64"
+    "hash": "79ed783267c24a8a0c8fb8ecab8e96b40973194cb1b82ca03a9207f2b7ed3754"
   },
   {
     "id": "7300030",
@@ -5284,7 +5284,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 2877,
+    "signaturesCount": 2912,
     "quorum": 50000,
     "openingDate": "2026-07-23",
     "deadline": "2027-01-23",
@@ -5336,12 +5336,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "www.leggianimaliste.it",
-      "sostenitori": 2877,
+      "sostenitori": 2912,
       "supportata": false,
       "titolo": "“Legge Abbassa Spese Veterinarie”: Introduzione dell'obbligo di contrattare il prezzo dei farmaci veterinari tra  le aziende farmaceutiche ed il Ministero della Salute ",
       "titoloLeggeCostituzionale": "Obbligo di negoziazione tra il Ministero della Salute e le aziende farmaceutiche in relazione ai prodotti farmaceutici ad uso veterinario"
     },
-    "hash": "c354e94a76f8b2f99697e1e3ffda4bd90aabf0134d52836f1ae5b83b3136c13d"
+    "hash": "810acbadc75b3e382ee97579d0699cb65b8b25789af659c8674c066d08b16eb1"
   },
   {
     "id": "7500000",
@@ -5483,7 +5483,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 53873,
+    "signaturesCount": 53999,
     "quorum": 50000,
     "openingDate": "2026-09-30",
     "deadline": "2027-03-30",
@@ -5535,12 +5535,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "https://ripudia.it/",
-      "sostenitori": 53873,
+      "sostenitori": 53999,
       "supportata": false,
       "titolo": "\"io obietto la  guerra\" - proposta  di  legge  di  iniziativa popolare per il diritto alla obiezione di coscienza alla guerra",
       "titoloLeggeCostituzionale": "\"io obietto la  guerra\" - proposta  di  legge  di  iniziativa popolare per il diritto alla obiezione di coscienza alla guerra"
     },
-    "hash": "5c22e304a6752b251f3088dbddcd4349eb24c3a3d25f8dabfc432c9e618d8616"
+    "hash": "d24f206696b8a0992a62ef1fd274d9594513ca320a7e9c449d7a79c792958459"
   },
   {
     "id": "7800000",
@@ -5549,7 +5549,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 9193,
+    "signaturesCount": 9274,
     "quorum": 50000,
     "openingDate": "2026-11-10",
     "deadline": "2027-05-10",
@@ -5601,12 +5601,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "https://ora-italia.it/ilvotoetuo/",
-      "sostenitori": 9193,
+      "sostenitori": 9274,
       "supportata": false,
       "titolo": "Garanzia della libertà di scelta degli elettori\ne della parità di accesso alle elezioni",
       "titoloLeggeCostituzionale": "Garanzia della libertà di scelta degli elettori e della parità di accesso alle elezioni"
     },
-    "hash": "fefbf8b05e6ebef4104fa42572cc6743f1c1ce91e4589c3605a5620017fe4ee3"
+    "hash": "40b910b07ba6def9cf61dcd14f5531eca4bf9cee1119545ba9d3fe3987b0a3a6"
   },
   {
     "id": "7900000",
@@ -5615,7 +5615,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 87576,
+    "signaturesCount": 88501,
     "quorum": 50000,
     "openingDate": "2026-11-18",
     "deadline": "2027-05-18",
@@ -5658,12 +5658,12 @@
       },
       "quesito": "",
       "quorum": 50000,
-      "sostenitori": 87576,
+      "sostenitori": 88501,
       "supportata": false,
       "titolo": "DISPOSIZIONI PER LA RIVALUTAZIONE INTEGRALE DEI TRATTAMENTI PENSIONISTICI, L'ESENZIONE FISCALE DEGLI INCREMENTI E IL RAFFORZAMENTO DELLA NO TAX AREA",
       "titoloLeggeCostituzionale": "Disposizioni per la rivalutazione integrale dei trattamenti pensionistici, l’esenzione fiscale degli incrementi e il rafforzamento della no tax area"
     },
-    "hash": "40ccdc30b60e7d7cdf6235a5a473188bb3b91a84806800f2229c64448d65a3a3"
+    "hash": "df2846eeff572da0a2ab501c6667b2e4b4ff963d93763a3250d23901abfaadcf"
   },
   {
     "id": "8000000",
@@ -5738,7 +5738,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 4648,
+    "signaturesCount": 4832,
     "quorum": 50000,
     "openingDate": "2026-11-23",
     "deadline": "2027-05-23",
@@ -5790,12 +5790,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "https://perunmondomultipolare.it ",
-      "sostenitori": 4648,
+      "sostenitori": 4832,
       "supportata": false,
       "titolo": "Disposizioni per l'avvio delle procedure di adesione della Repubblica Italiana al gruppo intergovernativo BRICS e al Nuovo Banco di Sviluppo (NDB)",
       "titoloLeggeCostituzionale": "Disposizioni per l'avvio delle procedure di adesione della Repubblica Italiana al gruppo intergovernativo BRICS e al Nuovo Banco di Sviluppo (NDB)"
     },
-    "hash": "3388529ed22488870ce84ab558f4cf90351b739fd0ce22fcd1adc4a681437920"
+    "hash": "040d109c99829fdb585f63246f9a27acff1b6ea775f657a33b26961a991a0314"
   },
   {
     "id": "8000005",
@@ -5804,7 +5804,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 153,
+    "signaturesCount": 165,
     "quorum": 50000,
     "openingDate": "2026-11-26",
     "deadline": "2027-05-26",
@@ -5847,12 +5847,12 @@
       },
       "quesito": "",
       "quorum": 50000,
-      "sostenitori": 153,
+      "sostenitori": 165,
       "supportata": false,
       "titolo": "Riforma dei Servizi Sociali e Tutela della Famiglia: Disposizioni in materia di trasparenza, oggettività delle relazioni sociali, progetto personalizzato partecipato e garanzie procedimentali",
       "titoloLeggeCostituzionale": "Riforma dei Servizi Sociali e Tutela della Famiglia: Disposizioni in materia di trasparenza, oggettività delle relazioni sociali, progetto personalizzato partecipato e garanzie procedimentali"
     },
-    "hash": "320b7017617c4840c8928d8d1f2d5139a769fbd6e3774bbd8522b11a9ac43e28"
+    "hash": "c5c9517eaf51f9f10684322853088ae2f5417081214d4d84c66a3ec0032ca4f1"
   },
   {
     "id": "8100001",
@@ -5861,7 +5861,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 1424,
+    "signaturesCount": 2596,
     "quorum": 50000,
     "openingDate": "2026-11-30",
     "deadline": "2027-05-30",
@@ -5913,12 +5913,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "https://sdplsindacato.it/proposta-di-legge/ ",
-      "sostenitori": 1424,
+      "sostenitori": 2596,
       "supportata": false,
       "titolo": "Introduzione della figura dello Psicologo del Lavoro e delle Organizzazioni nel sistema di tutela della salute e della sicurezza sul lavoro per tutti i datori di lavoro pubblici e privati\n",
       "titoloLeggeCostituzionale": "Introduzione della figura dello Psicologo del Lavoro e delle Organizzazioni nel sistema di tutela della salute e della sicurezza sul lavoro per tutti i datori di lavoro pubblici e privati"
     },
-    "hash": "ff4174c62fb5c31c6aed78b495ad7d33f47feee24f6a9087bdbf163dce8d95de"
+    "hash": "e631c6fbd776f6ead6d61622bae84f8a3623658dab2f7a71d75e02ee84549cdc"
   },
   {
     "id": "900002",
