@@ -1,5 +1,227 @@
 [
   {
+    "id": "36a87fe4ade34851df3cbe5a22ba5f191c206a8f0d4320668c7c09e80d2428f8",
+    "type": "created",
+    "itemId": "8200002",
+    "title": "\"MATRIMONIO EGUALITARIO E UGUAGLIANZA FAMILIARE\". \n\nDisposizioni in materia di vita familiare delle coppie formate da persone dello stesso sesso e di stato giuridico dei figli, nonché di accesso all’adozione e alla procreazione medicalmente assistita per le persone di stato libero",
+    "changes": [],
+    "createdAt": "2026-12-04T07:44:52.209Z",
+    "item": {
+      "id": "8200002",
+      "title": "\"MATRIMONIO EGUALITARIO E UGUAGLIANZA FAMILIARE\". \n\nDisposizioni in materia di vita familiare delle coppie formate da persone dello stesso sesso e di stato giuridico dei figli, nonché di accesso all’adozione e alla procreazione medicalmente assistita per le persone di stato libero",
+      "category": "QUESTIONI SOCIALI",
+      "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
+      "status": "IN RACCOLTA FIRME",
+      "committee": "",
+      "signaturesCount": 3,
+      "quorum": 50000,
+      "openingDate": "2026-12-04",
+      "deadline": "2027-06-04",
+      "detailUrl": "https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/8200002",
+      "logoUrl": "https://firmereferendum.giustizia.it/referendum/api-portal/iniziativa/public/logo/8200002",
+      "raw": {
+        "dataApertura": "2026-12-04",
+        "dataFineRaccolta": "2027-06-04",
+        "dataFineValidita": "9999-12-31",
+        "dataGazzetta": "2026-12-01",
+        "dataInizioRaccolta": "2026-12-04",
+        "dataInizioValidita": "2026-12-03",
+        "dataIns": "2026-12-03T23:56:38",
+        "dataUltimoAgg": "2026-12-04",
+        "descrizione": "La proposta fa parte dell’iniziativa “TRE PASSI AVANTI” insieme alle proposte di legge per la prevenzione dei crimini d’odio e per il contrasto alle pratiche di conversione.\n\n\nLa proposta di legge introduce il matrimonio egualitario, consentendo anche alle coppie dello stesso sesso di sposarsi, con i medesimi diritti e doveri previsti per le altre coppie. \nLa proposta intende inoltre garantire pari diritti e pari tutele a tutte le famiglie, superando le differenze di trattamento legate al sesso dei componenti della coppia e assicurando a ogni figlio gli stessi diritti, indipendentemente dalla composizione della famiglia in cui cresce. \nEstende inoltre l'accesso alla procreazione medicalmente assistita alle coppie formate da due donne e alle persone singole, e consente l'adozione anche alle persone non coniugate, alle coppie conviventi e alle coppie unite civilmente. \nParticolare attenzione è dedicata alla tutela dei figli, attraverso il riconoscimento giuridico di entrambi i genitori nelle famiglie omogenitoriali e la disciplina del riconoscimento degli atti di nascita formati all'estero, nel rispetto dell'interesse del minore. \nLa proposta mira a rendere il diritto di famiglia più equo e coerente con i principi costituzionali di uguaglianza, riconoscendo la pluralità delle realtà familiari e garantendo a tutte le persone, e soprattutto ai bambini e alle bambine, pari dignità, diritti e protezione.",
+        "descrizioneBreve": "La proposta introduce il matrimonio egualitario, riconoscendo alle coppie dello stesso sesso gli stessi diritti e doveri delle altre coppie. Estende l'accesso alla procreazione medicalmente assistita alle coppie di donne e alle persone singole e consente l'adozione anche alle persone non coniugate e alle coppie conviventi o unite civilmente. Garantisce pari diritti ai figli di tutte le famiglie, attraverso il riconoscimento giuridico di entrambi i genitori nelle coppie omogenitoriali e la tutela dei rapporti di filiazione costituiti all'estero, nel rispetto dell'interesse del minore.",
+        "estremi": "6100008",
+        "id": 8200002,
+        "idComitato": [],
+        "idDecCatIniziativa": {
+          "dataFineValidita": "1999-12-31",
+          "dataInizioValidita": "2021-08-01",
+          "descrizione": "QUESTIONI SOCIALI",
+          "id": 8,
+          "nome": "QUESTIONI SOCIALI"
+        },
+        "idDecStatoIniziativa": {
+          "dataFineValidita": "9999-12-31",
+          "dataInizioValidita": "2021-08-01",
+          "descrizione": "IN RACCOLTA FIRME",
+          "id": 2,
+          "nome": "IN RACCOLTA FIRME"
+        },
+        "idDecStatoLogo": {
+          "dataFineValidita": "9999-12-31",
+          "dataInizioValidita": "2021-09-22",
+          "descrizione": "VERIFICATO",
+          "id": 1,
+          "nome": "VERIFICATO"
+        },
+        "idDecTipoIniziativa": {
+          "dataFineValidita": "9999-12-31",
+          "dataInizioValidita": "2021-08-01",
+          "descrizione": "Legge di iniziativa popolare (art. 71 Costituzione)",
+          "id": 4,
+          "nome": "Legge di iniziativa popolare (art. 71 Costituzione)"
+        },
+        "logo": "",
+        "quesito": "",
+        "quorum": 50000,
+        "sito": "www.lastradadeidiritti.it",
+        "sostenitori": 3,
+        "supportata": false,
+        "titolo": "\"MATRIMONIO EGUALITARIO E UGUAGLIANZA FAMILIARE\". \n\nDisposizioni in materia di vita familiare delle coppie formate da persone dello stesso sesso e di stato giuridico dei figli, nonché di accesso all’adozione e alla procreazione medicalmente assistita per le persone di stato libero",
+        "titoloLeggeCostituzionale": "Disposizioni in materia di vita familiare delle coppie formate da persone dello stesso sesso e di stato giuridico dei figli, nonché di accesso all’adozione e alla procreazione medicalmente assistita"
+      },
+      "hash": "6ef2aa550b145294d68860cf81242836507d8897c6ebfb1d245b4977a8106918"
+    }
+  },
+  {
+    "id": "0ab189846a819d3043f8521299b76abe11ee91da32ab4e98c716d4279b0fd654",
+    "type": "created",
+    "itemId": "8200003",
+    "title": "PREVENZIONE DEI CRIMINI D'ODIO.\n\nDisposizioni per la promozione delle pari opportunità e della pari dignità sociale e per la prevenzione delle discriminazioni, della violenza e dei crimini d'odio",
+    "changes": [],
+    "createdAt": "2026-12-04T07:44:52.209Z",
+    "item": {
+      "id": "8200003",
+      "title": "PREVENZIONE DEI CRIMINI D'ODIO.\n\nDisposizioni per la promozione delle pari opportunità e della pari dignità sociale e per la prevenzione delle discriminazioni, della violenza e dei crimini d'odio",
+      "category": "QUESTIONI SOCIALI",
+      "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
+      "status": "IN RACCOLTA FIRME",
+      "committee": "",
+      "signaturesCount": 3,
+      "quorum": 50000,
+      "openingDate": "2026-12-04",
+      "deadline": "2027-06-04",
+      "detailUrl": "https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/8200003",
+      "logoUrl": "https://firmereferendum.giustizia.it/referendum/api-portal/iniziativa/public/logo/8200003",
+      "raw": {
+        "dataApertura": "2026-12-04",
+        "dataFineRaccolta": "2027-06-04",
+        "dataFineValidita": "9999-12-31",
+        "dataGazzetta": "2026-12-01",
+        "dataInizioRaccolta": "2026-12-04",
+        "dataInizioValidita": "2026-12-04",
+        "dataIns": "2026-12-04T00:11:10",
+        "dataUltimoAgg": "2026-12-04",
+        "descrizione": "La proposta fa parte dell’iniziativa “TRE PASSI AVANTI” insieme alle proposte di legge per il matrimonio egualitario e per il contrasto alle pratiche di conversione.\n\n\nLa proposta di legge rafforza la tutela delle persone contro le discriminazioni, la violenza e i crimini d'odio, promuovendo una società nella quale ciascuno possa vivere liberamente la propria identità e le proprie relazioni, senza subire esclusioni, minacce o aggressioni.\nSi introduce una disciplina organica per prevenire e contrastare le discriminazioni fondate sull'orientamento sessuale, sull'identità di genere, sull'espressione di genere e sulle caratteristiche sessuali.\nPrevede interventi educativi nelle scuole, a partire dall’introduzione dell’educazione sessuoaffettiva, sensibilizzazione e formazione del personale , maggiori garanzie contro le discriminazioni nel lavoro, nell'istruzione, nella sanità e nell'accesso ai servizi.\nRafforza inoltre la rete dei centri antidiscriminazione e delle strutture di accoglienza.\nLa proposta, infine, estende le tutele contro i crimini d'odio alle condotte motivate anche dalla disabilità, dal sesso, dal genere, dall'orientamento sessuale e dall'identità di genere, prevedendo specifiche misure contro le forme più gravi di discorso d'odio, nel rispetto della libertà di espressione.\nL'obiettivo è prevenire la violenza prima che si manifesti, proteggere chi ne è vittima e rendere effettivo il principio costituzionale di pari dignità sociale.",
+        "descrizioneBreve": "La proposta rafforza la prevenzione e il contrasto delle discriminazioni e dei crimini d'odio, anche per orientamento sessuale, identità ed espressione di genere e caratteristiche sessuali. Prevede educazione sessuo-affettiva nelle scuole, formazione e maggiori tutele nel lavoro, nella sanità e nei servizi. Potenzia i centri antidiscriminazione e l'assistenza alle vittime. Estende le tutele contro i crimini d'odio anche alle condotte motivate da disabilità, sesso e genere e contrasta le forme più gravi di discorso d'odio, nel rispetto della libertà di espressione.",
+        "estremi": "6100005",
+        "id": 8200003,
+        "idComitato": [],
+        "idDecCatIniziativa": {
+          "dataFineValidita": "1999-12-31",
+          "dataInizioValidita": "2021-08-01",
+          "descrizione": "QUESTIONI SOCIALI",
+          "id": 8,
+          "nome": "QUESTIONI SOCIALI"
+        },
+        "idDecStatoIniziativa": {
+          "dataFineValidita": "9999-12-31",
+          "dataInizioValidita": "2021-08-01",
+          "descrizione": "IN RACCOLTA FIRME",
+          "id": 2,
+          "nome": "IN RACCOLTA FIRME"
+        },
+        "idDecStatoLogo": {
+          "dataFineValidita": "9999-12-31",
+          "dataInizioValidita": "2021-09-22",
+          "descrizione": "VERIFICATO",
+          "id": 1,
+          "nome": "VERIFICATO"
+        },
+        "idDecTipoIniziativa": {
+          "dataFineValidita": "9999-12-31",
+          "dataInizioValidita": "2021-08-01",
+          "descrizione": "Legge di iniziativa popolare (art. 71 Costituzione)",
+          "id": 4,
+          "nome": "Legge di iniziativa popolare (art. 71 Costituzione)"
+        },
+        "logo": "",
+        "quesito": "",
+        "quorum": 50000,
+        "sito": "www.lastradadeidiritti.it",
+        "sostenitori": 3,
+        "supportata": false,
+        "titolo": "PREVENZIONE DEI CRIMINI D'ODIO.\n\nDisposizioni per la promozione delle pari opportunità e della pari dignità sociale e per la prevenzione delle discriminazioni, della violenza e dei crimini d'odio",
+        "titoloLeggeCostituzionale": "Disposizioni per la promozione delle pari opportunità e della pari dignità sociale e per la prevenzione delle discriminazioni, della violenza e dei crimini d'odio"
+      },
+      "hash": "6ef5aa1a8b648b3d064a1549a94df797bbbfc85755022b86698691a7b8ae4c70"
+    }
+  },
+  {
+    "id": "49dace4bbeb6aa684876f1e9aff590faf8cf0f15f5909cd31e903561333d4a64",
+    "type": "created",
+    "itemId": "8200004",
+    "title": "CONTRASTO ALLE PRATICHE DI CONVERSIONE. \n\nMisure di prevenzione e contrasto delle pratiche di conversione dell'orientamento sessuale e dell'identità di genere",
+    "changes": [],
+    "createdAt": "2026-12-04T07:44:52.209Z",
+    "item": {
+      "id": "8200004",
+      "title": "CONTRASTO ALLE PRATICHE DI CONVERSIONE. \n\nMisure di prevenzione e contrasto delle pratiche di conversione dell'orientamento sessuale e dell'identità di genere",
+      "category": "QUESTIONI SOCIALI",
+      "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
+      "status": "IN RACCOLTA FIRME",
+      "committee": "",
+      "signaturesCount": 2,
+      "quorum": 50000,
+      "openingDate": "2026-12-04",
+      "deadline": "2027-06-04",
+      "detailUrl": "https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/8200004",
+      "logoUrl": "https://firmereferendum.giustizia.it/referendum/api-portal/iniziativa/public/logo/8200004",
+      "raw": {
+        "dataApertura": "2026-12-04",
+        "dataFineRaccolta": "2027-06-04",
+        "dataFineValidita": "9999-12-31",
+        "dataGazzetta": "2026-12-01",
+        "dataInizioRaccolta": "2026-12-04",
+        "dataInizioValidita": "2026-12-04",
+        "dataIns": "2026-12-04T00:29:47",
+        "dataUltimoAgg": "2026-12-04",
+        "descrizione": "La proposta fa parte dell’iniziativa “TRE PASSI AVANTI” insieme alle proposte di legge per il matrimonio egualitario e per la prevenzione dei crimini d’odio.\n\nLa proposta di legge intende vietare le cosiddette pratiche di conversione, ossia gli interventi diretti a modificare o reprimere l'orientamento sessuale, l'identità di genere o l'espressione di genere di una persona, sulla base del presupposto che debbano essere corretti o cambiati.\nQueste pratiche, prive di giustificazione terapeutica e dannose per la salute psicologica, possono assumere forme diverse, dai trattamenti presentati come sanitari ai percorsi di rieducazione, fino alle pressioni esercitate in contesti familiari, religiosi o comunitari.\nLa proposta introduce sanzioni per chi realizza, organizza, offre o pubblicizza tali pratiche, con maggiore severità quando sono coinvolti minorenni, persone vulnerabili o professionisti.\nSono inoltre previste misure per contrastarne la commercializzazione, tutelare le vittime e promuovere la prevenzione attraverso gli ordini e le associazioni professionali.\nLa legge salvaguarda espressamente la libertà delle persone di intraprendere percorsi di sostegno psicologico, esplorazione personale e affermazione di genere, purché non siano orientati a imporre un'identità o un orientamento prestabiliti.\nL'obiettivo è proteggere la dignità, la salute e l'autodeterminazione di ogni persona, affermando il principio che nessuno debba essere sottoposto a tentativi di modificare ciò che è.",
+        "descrizioneBreve": "La proposta vieta le pratiche di conversione, volte a modificare o reprimere l'orientamento sessuale, l'identità o l'espressione di genere di una persona. Introduce sanzioni penali per chi le realizza, organizza, offre o pubblicizza, con pene più severe nei casi previsti dalla legge. Contrasta la commercializzazione di tali pratiche, tutela le vittime e promuove la prevenzione anche attraverso gli ordini professionali. Restano liberi i percorsi di sostegno psicologico, esplorazione personale e affermazione di genere che non impongano un orientamento o un'identità prestabiliti.",
+        "estremi": "6100007",
+        "id": 8200004,
+        "idComitato": [],
+        "idDecCatIniziativa": {
+          "dataFineValidita": "1999-12-31",
+          "dataInizioValidita": "2021-08-01",
+          "descrizione": "QUESTIONI SOCIALI",
+          "id": 8,
+          "nome": "QUESTIONI SOCIALI"
+        },
+        "idDecStatoIniziativa": {
+          "dataFineValidita": "9999-12-31",
+          "dataInizioValidita": "2021-08-01",
+          "descrizione": "IN RACCOLTA FIRME",
+          "id": 2,
+          "nome": "IN RACCOLTA FIRME"
+        },
+        "idDecStatoLogo": {
+          "dataFineValidita": "9999-12-31",
+          "dataInizioValidita": "2021-09-22",
+          "descrizione": "VERIFICATO",
+          "id": 1,
+          "nome": "VERIFICATO"
+        },
+        "idDecTipoIniziativa": {
+          "dataFineValidita": "9999-12-31",
+          "dataInizioValidita": "2021-08-01",
+          "descrizione": "Legge di iniziativa popolare (art. 71 Costituzione)",
+          "id": 4,
+          "nome": "Legge di iniziativa popolare (art. 71 Costituzione)"
+        },
+        "logo": "",
+        "quesito": "",
+        "quorum": 50000,
+        "sito": "www.lastradadeidiritti.it",
+        "sostenitori": 2,
+        "supportata": false,
+        "titolo": "CONTRASTO ALLE PRATICHE DI CONVERSIONE. \n\nMisure di prevenzione e contrasto delle pratiche di conversione dell'orientamento sessuale e dell'identità di genere",
+        "titoloLeggeCostituzionale": "Misure di prevenzione e contrasto delle pratiche di conversione dell'orientamento sessuale e dell'identità di genere"
+      },
+      "hash": "18ec8a7f91e04c9e83d29d0d8b380103da40eb9cd347b21bd368d08a83e847c0"
+    }
+  },
+  {
     "id": "ca3328c155671841f8fd8e82a949878ef7de5320c007151bfcd4265e5c87c3ae",
     "type": "created",
     "itemId": "8100001",
