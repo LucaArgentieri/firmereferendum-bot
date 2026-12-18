@@ -1,5 +1,78 @@
 [
   {
+    "id": "c9593c2fae0ce35ad17ccd7735e05d3b83a05db6d1947566f53de66d7ca86b4b",
+    "type": "created",
+    "itemId": "8400000",
+    "title": "“Statuto dell’Idoneo e Razionalizzazione del Reclutamento nelle Pubbliche Amministrazioni”",
+    "changes": [],
+    "createdAt": "2026-12-18T15:14:07.488Z",
+    "item": {
+      "id": "8400000",
+      "title": "“Statuto dell’Idoneo e Razionalizzazione del Reclutamento nelle Pubbliche Amministrazioni”",
+      "category": "OCCUPAZIONE E LAVORO",
+      "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
+      "status": "IN RACCOLTA FIRME",
+      "committee": "",
+      "signaturesCount": 302,
+      "quorum": 50000,
+      "openingDate": "2026-12-18",
+      "deadline": "2027-06-18",
+      "detailUrl": "https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/8400000",
+      "logoUrl": "https://firmereferendum.giustizia.it/referendum/api-portal/iniziativa/public/logo/8400000",
+      "raw": {
+        "dataApertura": "2026-12-18",
+        "dataFineRaccolta": "2027-06-18",
+        "dataFineValidita": "9999-12-31",
+        "dataGazzetta": "2026-12-17",
+        "dataInizioRaccolta": "2026-12-18",
+        "dataInizioValidita": "2026-12-18",
+        "dataIns": "2026-12-18T12:07:34",
+        "dataUltimoAgg": "2026-12-18",
+        "descrizione": "La proposta di legge “Statuto dell'Idoneo e Razionalizzazione del Reclutamento nelle Pubbliche Amministrazioni” introduce una riforma organica per eliminare i \"concorsi fotocopia\" e lo spreco di risorse pubbliche, qualificando l'idoneità come interesse legittimo che si consolida in diritto soggettivo al verificarsi della vacanza in organico.\nIl testo impone alle amministrazioni il divieto assoluto di bandire nuove selezioni in presenza di graduatorie proprie vigenti e capienti. In loro assenza, diventa obbligatorio consultare la nuova Piattaforma Digitale Nazionale degli Idonei per attingere da graduatorie di altri enti tramite convenzione; l'eventuale deroga è ammessa solo in via eccezionale con motivazione analitica, a pena di nullità, sotto la vigilanza dell'ANAC e il controllo della Corte dei Conti per danno erariale.\nLa riforma abroga inoltre la norma \"taglia-idonei\", unifica i concorsi territoriali in un'unica Graduatoria Nazionale di Merito e rende l'idoneità un titolo valutabile per cinque anni. Fissa la vigenza delle graduatorie a due anni per gli enti centrali e a tre per gli enti locali, facendola decorrere dall'effettiva immissione in servizio dei primi assunti, con una proroga transitoria di 18 mesi per quelle in essere. Infine, armonizza i titoli di preferenza e istituisce una riserva \"monouso\" del 15% per i tirocinanti degli uffici giudiziari ex art. 73.",
+        "descrizioneBreve": "La proposta di legge “Statuto dell'Idoneo” riforma il reclutamento nella Pubblica Amministrazione imponendo l'obbligo di scorrimento delle graduatorie vigenti e il divieto assoluto di nuovi concorsi fotocopia. Istituisce la Piattaforma Digitale Nazionale degli Idonei, abroga la norma taglia-idonei, unifica le graduatorie su scala nazionale e fa decorrere la loro validità dalla prima assunzione. Prevede inoltre una riserva del 15% per i tirocinanti ex art. 73 e proroga di 18 mesi le graduatorie in essere, sotto la vigilanza di ANAC e Corte dei Conti.",
+        "estremi": "6300001",
+        "id": 8400000,
+        "idComitato": [],
+        "idDecCatIniziativa": {
+          "dataFineValidita": "1999-12-31",
+          "dataInizioValidita": "2021-08-01",
+          "descrizione": "OCCUPAZIONE E LAVORO",
+          "id": 12,
+          "nome": "OCCUPAZIONE E LAVORO"
+        },
+        "idDecStatoIniziativa": {
+          "dataFineValidita": "9999-12-31",
+          "dataInizioValidita": "2021-08-01",
+          "descrizione": "IN RACCOLTA FIRME",
+          "id": 2,
+          "nome": "IN RACCOLTA FIRME"
+        },
+        "idDecStatoLogo": {
+          "dataFineValidita": "9999-12-31",
+          "dataInizioValidita": "2021-09-22",
+          "descrizione": "VERIFICATO",
+          "id": 1,
+          "nome": "VERIFICATO"
+        },
+        "idDecTipoIniziativa": {
+          "dataFineValidita": "9999-12-31",
+          "dataInizioValidita": "2021-08-01",
+          "descrizione": "Legge di iniziativa popolare (art. 71 Costituzione)",
+          "id": 4,
+          "nome": "Legge di iniziativa popolare (art. 71 Costituzione)"
+        },
+        "logo": "",
+        "quesito": "",
+        "quorum": 50000,
+        "sostenitori": 302,
+        "supportata": false,
+        "titolo": "“Statuto dell’Idoneo e Razionalizzazione del Reclutamento nelle Pubbliche Amministrazioni” ",
+        "titoloLeggeCostituzionale": "“Statuto dell’Idoneo e Razionalizzazione del Reclutamento nelle Pubbliche Amministrazioni” "
+      },
+      "hash": "5000e2541e27696835baeb59687e5f458e2db007d43bac97b713d5d1216db13e"
+    }
+  },
+  {
     "id": "36a87fe4ade34851df3cbe5a22ba5f191c206a8f0d4320668c7c09e80d2428f8",
     "type": "created",
     "itemId": "8200002",
