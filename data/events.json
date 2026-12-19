@@ -1,5 +1,78 @@
 [
   {
+    "id": "143a3341c1fbd456aecc4cf94d1a525e56968c7c0d4940f7ddf143ffec358d43",
+    "type": "created",
+    "itemId": "8300001",
+    "title": "Integrazione o ReImmigrazione – Disposizioni per il governo dell’ingresso, dell’integrazione, della permanenza e del ritorno degli stranieri",
+    "changes": [],
+    "createdAt": "2026-12-19T14:41:48.832Z",
+    "item": {
+      "id": "8300001",
+      "title": "Integrazione o ReImmigrazione – Disposizioni per il governo dell’ingresso, dell’integrazione, della permanenza e del ritorno degli stranieri",
+      "category": "DIRITTO",
+      "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
+      "status": "IN RACCOLTA FIRME",
+      "committee": "",
+      "signaturesCount": 1,
+      "quorum": 50000,
+      "openingDate": "2026-12-19",
+      "deadline": "2027-06-19",
+      "detailUrl": "https://firmereferendum.giustizia.it/referendum/open/dettaglio-open/8300001",
+      "logoUrl": "https://firmereferendum.giustizia.it/referendum/api-portal/iniziativa/public/logo/8300001",
+      "raw": {
+        "dataApertura": "2026-12-19",
+        "dataFineRaccolta": "2027-06-19",
+        "dataFineValidita": "9999-12-31",
+        "dataGazzetta": "2026-12-04",
+        "dataInizioRaccolta": "2026-12-19",
+        "dataInizioValidita": "2026-12-10",
+        "dataIns": "2026-12-10T14:08:26",
+        "dataUltimoAgg": "2026-12-19",
+        "descrizione": "«Integrazione o ReImmigrazione», proposta di legge di iniziativa popolare promossa da Italiani InFormazione, è espressione della sovranità italiana e intende superare la gestione emergenziale dell’immigrazione e la concezione economicistica che riduce lo straniero a forza lavoro.\n\nIl principio ordinatore della riforma è l’integrazione come percorso individuale, progressivo e verificabile. Lo Stato garantisce le opportunità; la persona assume le proprie responsabilità. La permanenza si consolida attraverso il lavoro, la conoscenza della lingua italiana, il rispetto delle regole e dei principi costituzionali.\n\nLa proposta prevede il superamento dei decreti flussi, la domanda individuale di ingresso, il contributo personale per l’integrazione, le verifiche periodiche, il rafforzamento dell’Accordo di integrazione e il permesso unico di permanenza. Introduce inoltre la gestione diretta statale dei Centri per i rimpatri, un Corpo di Polizia dell’Immigrazione e un Ministero dell’Integrazione e della ReImmigrazione.\n\nLa ReImmigrazione non è remigrazione identitaria: non riguarda categorie etniche, nazionali o religiose, ma costituisce un possibile esito della valutazione individuale, nel rispetto delle garanzie costituzionali, europee e internazionali.\n\nIl cuore del paradigma è il riconoscimento del dovere di integrazione, destinato, nella prospettiva dei promotori, a trovare espresso riconoscimento nella Costituzione attraverso un distinto procedimento di revisione costituzionale.",
+        "descrizioneBreve": "«Integrazione o ReImmigrazione» propone un nuovo paradigma per governare l’immigrazione oltre l’emergenza e la concezione economicistica dello straniero. Al centro della riforma vi è il percorso individuale di integrazione, fondato su diritti, doveri e responsabilità. Lo Stato garantisce gli strumenti per integrarsi; la persona assume il dovere di partecipare al percorso. La ReImmigrazione, distinta dalla remigrazione identitaria, costituisce un possibile esito individuale, nel rispetto della Costituzione. Il paradigma è di elaborazione italiana ed espressione della sovranità nazionale.",
+        "estremi": "6200000",
+        "id": 8300001,
+        "idComitato": [],
+        "idDecCatIniziativa": {
+          "dataFineValidita": "1999-12-31",
+          "dataInizioValidita": "2021-08-01",
+          "descrizione": "DIRITTO",
+          "id": 4,
+          "nome": "DIRITTO"
+        },
+        "idDecStatoIniziativa": {
+          "dataFineValidita": "9999-12-31",
+          "dataInizioValidita": "2021-08-01",
+          "descrizione": "IN RACCOLTA FIRME",
+          "id": 2,
+          "nome": "IN RACCOLTA FIRME"
+        },
+        "idDecStatoLogo": {
+          "dataFineValidita": "9999-12-31",
+          "dataInizioValidita": "2021-09-22",
+          "descrizione": "VERIFICATO",
+          "id": 1,
+          "nome": "VERIFICATO"
+        },
+        "idDecTipoIniziativa": {
+          "dataFineValidita": "9999-12-31",
+          "dataInizioValidita": "2021-08-01",
+          "descrizione": "Legge di iniziativa popolare (art. 71 Costituzione)",
+          "id": 4,
+          "nome": "Legge di iniziativa popolare (art. 71 Costituzione)"
+        },
+        "logo": "",
+        "quesito": "",
+        "quorum": 50000,
+        "sostenitori": 1,
+        "supportata": false,
+        "titolo": "Integrazione o ReImmigrazione – Disposizioni per il governo dell’ingresso, dell’integrazione, della permanenza e del ritorno degli stranieri",
+        "titoloLeggeCostituzionale": "Integrazione o ReImmigrazione - Disposizioni per il governo dell’ingresso, dell’integrazione, della permanenza e del ritorno degli stranieri"
+      },
+      "hash": "7353b94dd23aaeb74e4762588ac51e9341e09e8ae8761527ca18ff70db19e704"
+    }
+  },
+  {
     "id": "c9593c2fae0ce35ad17ccd7735e05d3b83a05db6d1947566f53de66d7ca86b4b",
     "type": "created",
     "itemId": "8400000",
