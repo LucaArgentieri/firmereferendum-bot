@@ -2811,7 +2811,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 17592,
+    "signaturesCount": 17594,
     "quorum": 50000,
     "openingDate": "2026-01-13",
     "deadline": "2026-07-13",
@@ -2863,12 +2863,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "https://www.facebook.com/groups/redditominimogarantitoindividuale/?ref=share",
-      "sostenitori": 17592,
+      "sostenitori": 17594,
       "supportata": false,
       "titolo": "REDDITO MINIMO GARANTITO INDIVIDUALE (RMGI)",
       "titoloLeggeCostituzionale": "REDDITO MINIMO GARANTITO INDIVIDUALE (RMGI)"
     },
-    "hash": "f82feb8433129b04f2b40dd37dc25e2b54f708cad217220a5af9aec99a59026b"
+    "hash": "f01d4a22fe636a8be72f249db5689ace2a6dc0b50bcb76657d8b7a2e4afa1a8e"
   },
   {
     "id": "5600002",
@@ -5220,7 +5220,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 55686,
+    "signaturesCount": 55691,
     "quorum": 50000,
     "openingDate": "2026-07-23",
     "deadline": "2027-01-23",
@@ -5272,12 +5272,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "www.leggianimaliste.it",
-      "sostenitori": 55686,
+      "sostenitori": 55691,
       "supportata": false,
       "titolo": "“Carcere vero per chi commette reati sugli animali”: Innalzamento delle pene e introduzione di gravi recidive e aggravanti per chi uccide, maltratta e abbandona animali.",
       "titoloLeggeCostituzionale": "Modifiche  degli  articoli   544-bis,   544-ter,   544-quater, 544-quinquies e 727 del codice penale  con  innalzamento  delle  pene edittali per chi  maltratta,  uccide  o  abbandona  animali."
     },
-    "hash": "7e176a97d95911ea263def3709652281079769e675c8a51a0bd8da775f573274"
+    "hash": "e1ca176165fe0cb4af2eec5c118c66881498bf43dfd076ead1e88b40c952d639"
   },
   {
     "id": "7300030",
@@ -5485,7 +5485,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 56564,
+    "signaturesCount": 56566,
     "quorum": 50000,
     "openingDate": "2026-09-30",
     "deadline": "2027-03-30",
@@ -5537,12 +5537,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "https://ripudia.it/",
-      "sostenitori": 56564,
+      "sostenitori": 56566,
       "supportata": false,
       "titolo": "\"io obietto la  guerra\" - proposta  di  legge  di  iniziativa popolare per il diritto alla obiezione di coscienza alla guerra",
       "titoloLeggeCostituzionale": "\"io obietto la  guerra\" - proposta  di  legge  di  iniziativa popolare per il diritto alla obiezione di coscienza alla guerra"
     },
-    "hash": "0ee938e9ce3b3a5e1e92a235ea0932a0b444c0179bc89c6b5b83a550ab6b46cc"
+    "hash": "3a8b8d11ac23337572ee09a850b317c4f6ab60509bd97d6df10933c8c2ce97b4"
   },
   {
     "id": "7800000",
@@ -5551,7 +5551,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 11413,
+    "signaturesCount": 11414,
     "quorum": 50000,
     "openingDate": "2026-11-10",
     "deadline": "2027-05-10",
@@ -5603,12 +5603,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "https://ora-italia.it/ilvotoetuo/",
-      "sostenitori": 11413,
+      "sostenitori": 11414,
       "supportata": false,
       "titolo": "Garanzia della libertà di scelta degli elettori\ne della parità di accesso alle elezioni",
       "titoloLeggeCostituzionale": "Garanzia della libertà di scelta degli elettori e della parità di accesso alle elezioni"
     },
-    "hash": "70f4424307077f38908acf008c4ba99829c8608acaa63f7a1d0267567aad9246"
+    "hash": "457a4ed20790bb1206f09b23d6f326e4c67283b0b658b4d6276a6209888ed52c"
   },
   {
     "id": "7900000",
@@ -5617,7 +5617,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 94411,
+    "signaturesCount": 94416,
     "quorum": 50000,
     "openingDate": "2026-11-18",
     "deadline": "2027-05-18",
@@ -5660,12 +5660,12 @@
       },
       "quesito": "",
       "quorum": 50000,
-      "sostenitori": 94411,
+      "sostenitori": 94416,
       "supportata": false,
       "titolo": "DISPOSIZIONI PER LA RIVALUTAZIONE INTEGRALE DEI TRATTAMENTI PENSIONISTICI, L'ESENZIONE FISCALE DEGLI INCREMENTI E IL RAFFORZAMENTO DELLA NO TAX AREA",
       "titoloLeggeCostituzionale": "Disposizioni per la rivalutazione integrale dei trattamenti pensionistici, l’esenzione fiscale degli incrementi e il rafforzamento della no tax area"
     },
-    "hash": "afc8f5753ac49708857cfd6aee30f1fb1211d941e16e646d7fe41064655bf818"
+    "hash": "d070fba79dc38891f239be6786dfe13903d22fb3b35d21bfbc669924af6394f0"
   },
   {
     "id": "8000000",
@@ -5740,7 +5740,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 6912,
+    "signaturesCount": 6914,
     "quorum": 50000,
     "openingDate": "2026-11-23",
     "deadline": "2027-05-23",
@@ -5792,12 +5792,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "https://perunmondomultipolare.it ",
-      "sostenitori": 6912,
+      "sostenitori": 6914,
       "supportata": false,
       "titolo": "Disposizioni per l'avvio delle procedure di adesione della Repubblica Italiana al gruppo intergovernativo BRICS e al Nuovo Banco di Sviluppo (NDB)",
       "titoloLeggeCostituzionale": "Disposizioni per l'avvio delle procedure di adesione della Repubblica Italiana al gruppo intergovernativo BRICS e al Nuovo Banco di Sviluppo (NDB)"
     },
-    "hash": "ba093057893db65a7a285e3a666f5b410a1fafaadfc4e6ee4276c14e228513c1"
+    "hash": "36d936ede640b9ed2bc9972f8cdc1287e49e01c159a7caae717d6badb80b2247"
   },
   {
     "id": "8000005",
@@ -5929,7 +5929,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 4992,
+    "signaturesCount": 4996,
     "quorum": 50000,
     "openingDate": "2026-12-04",
     "deadline": "2027-06-04",
@@ -5981,12 +5981,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "www.lastradadeidiritti.it",
-      "sostenitori": 4992,
+      "sostenitori": 4996,
       "supportata": false,
       "titolo": "\"MATRIMONIO EGUALITARIO E UGUAGLIANZA FAMILIARE\". \n\nDisposizioni in materia di vita familiare delle coppie formate da persone dello stesso sesso e di stato giuridico dei figli, nonché di accesso all’adozione e alla procreazione medicalmente assistita per le persone di stato libero",
       "titoloLeggeCostituzionale": "Disposizioni in materia di vita familiare delle coppie formate da persone dello stesso sesso e di stato giuridico dei figli, nonché di accesso all’adozione e alla procreazione medicalmente assistita"
     },
-    "hash": "179c2864856d2fa7cd84bc96a607194611f6fb779973713e8f0b6ff64f1cce9b"
+    "hash": "58d5d0c37d6afb9b143408bdd67ac8d0092970996dde408cfaa2fd0f0ee444dc"
   },
   {
     "id": "8200003",
@@ -5995,7 +5995,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 4197,
+    "signaturesCount": 4199,
     "quorum": 50000,
     "openingDate": "2026-12-04",
     "deadline": "2027-06-04",
@@ -6047,12 +6047,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "www.lastradadeidiritti.it",
-      "sostenitori": 4197,
+      "sostenitori": 4199,
       "supportata": false,
       "titolo": "PREVENZIONE DEI CRIMINI D'ODIO.\n\nDisposizioni per la promozione delle pari opportunità e della pari dignità sociale e per la prevenzione delle discriminazioni, della violenza e dei crimini d'odio",
       "titoloLeggeCostituzionale": "Disposizioni per la promozione delle pari opportunità e della pari dignità sociale e per la prevenzione delle discriminazioni, della violenza e dei crimini d'odio"
     },
-    "hash": "019c3781d4df8ee1660643746cc7892ad5ed0b5b91a9b517f68ccd195ca71db0"
+    "hash": "3a188dc6208a23f8580f86ddadcf5e9d7c960512934216270d4bad5494a15ce4"
   },
   {
     "id": "8200004",
@@ -6061,7 +6061,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 4126,
+    "signaturesCount": 4130,
     "quorum": 50000,
     "openingDate": "2026-12-04",
     "deadline": "2027-06-04",
@@ -6113,12 +6113,12 @@
       "quesito": "",
       "quorum": 50000,
       "sito": "www.lastradadeidiritti.it",
-      "sostenitori": 4126,
+      "sostenitori": 4130,
       "supportata": false,
       "titolo": "CONTRASTO ALLE PRATICHE DI CONVERSIONE. \n\nMisure di prevenzione e contrasto delle pratiche di conversione dell'orientamento sessuale e dell'identità di genere",
       "titoloLeggeCostituzionale": "Misure di prevenzione e contrasto delle pratiche di conversione dell'orientamento sessuale e dell'identità di genere"
     },
-    "hash": "222b0ef0b5ffcc70cc142f2f9093130219dfbf4451189a1c8c6f98f9ff976cef"
+    "hash": "1a7eab935942e0993dc8a812df27dfecaeac718ed6b7fcc4591fa5fec93ff680"
   },
   {
     "id": "8300001",
@@ -6127,7 +6127,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 991,
+    "signaturesCount": 992,
     "quorum": 50000,
     "openingDate": "2026-12-19",
     "deadline": "2027-06-19",
@@ -6178,12 +6178,12 @@
       "logo": "",
       "quesito": "",
       "quorum": 50000,
-      "sostenitori": 991,
+      "sostenitori": 992,
       "supportata": false,
       "titolo": "Integrazione o ReImmigrazione – Disposizioni per il governo dell’ingresso, dell’integrazione, della permanenza e del ritorno degli stranieri",
       "titoloLeggeCostituzionale": "Integrazione o ReImmigrazione - Disposizioni per il governo dell’ingresso, dell’integrazione, della permanenza e del ritorno degli stranieri"
     },
-    "hash": "89cc30df9ecba7327042b689bf18bdcb392bb3b26a643ef3afc839c62ea979c2"
+    "hash": "b2aff2ae46fb9fd9cc1ebaab0d0976e0945e1e1bc6feaad6a6a21eb055804347"
   },
   {
     "id": "8400000",
@@ -6192,7 +6192,7 @@
     "type": "Legge di iniziativa popolare (art. 71 Costituzione)",
     "status": "IN RACCOLTA FIRME",
     "committee": "",
-    "signaturesCount": 6072,
+    "signaturesCount": 6073,
     "quorum": 50000,
     "openingDate": "2026-12-18",
     "deadline": "2027-06-18",
@@ -6243,12 +6243,12 @@
       "logo": "",
       "quesito": "",
       "quorum": 50000,
-      "sostenitori": 6072,
+      "sostenitori": 6073,
       "supportata": false,
       "titolo": "“Statuto dell’Idoneo e Razionalizzazione del Reclutamento nelle Pubbliche Amministrazioni” ",
       "titoloLeggeCostituzionale": "“Statuto dell’Idoneo e Razionalizzazione del Reclutamento nelle Pubbliche Amministrazioni” "
     },
-    "hash": "fb3add382da3b78bf6369670dcf0d9e4ce64f21c4b9468ad969b0e750db2992f"
+    "hash": "c74396cd89ce4c5ac1af0cdbca5e89c3fb24c86b79b4b2ccbc7b91d3a06fc47d"
   },
   {
     "id": "900002",
