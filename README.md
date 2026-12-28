@@ -24,7 +24,7 @@ Ad ogni esecuzione il bot segue questi passi:
 6. **Salvataggio** — scrive `data/latest.json`, `data/latest.hash` e `data/events.json` nel repository
 7. **Notifica** — invia i messaggi Telegram per gli eventi filtrati; ogni messaggio include titolo, descrizione, categoria, stato, date, firme e link diretto all'iniziativa
 
-GitHub Actions esegue questo ciclo ogni 15 minuti e committa i file `data/` solo se sono cambiati.
+GitHub Actions esegue questo ciclo due volte al giorno e committa i file `data/` solo se sono cambiati.
 
 ## Stack
 
@@ -154,11 +154,13 @@ Il workflow incluso usa `SEND_INITIAL_EVENTS=false`.
 
 ## Polling
 
-Il workflow `.github/workflows/poll.yml` parte ogni 15 minuti:
+Il workflow `.github/workflows/poll.yml` è programmato ogni giorno alle 08:17 e alle 20:17 UTC (in Italia, 09:17 e 21:17 con l’ora solare, 10:17 e 22:17 con l’ora legale):
 
 ```yaml
-cron: "*/15 * * * *"
+cron: "17 8,20 * * *"
 ```
+
+Le nuove iniziative vengono rilevate al prossimo controllo riuscito. GitHub Actions può avviare il workflow in ritardo rispetto all’orario previsto.
 
 Può anche essere avviato manualmente con `workflow_dispatch`.
 

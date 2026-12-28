@@ -2,7 +2,7 @@ name: Poll referendum Telegram
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "17 8,20 * * *"
   workflow_dispatch:
     inputs:
       baseline_only:
